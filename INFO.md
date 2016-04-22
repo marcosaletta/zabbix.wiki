@@ -1,6 +1,6 @@
 Le macchine coinvolte sono
 
--puppet-master nel tenant core (al momento 10.0.1.11 172.16.1.27)
+- puppet-master nel tenant core (al momento 10.0.1.11 172.16.1.27)
 - puppet-agent in demo2 (al momento 10.10.50.8)
 
 I moduli sono stati scritti a partire da quanto fatto in passato e modificati per seguire le istruzioni della guida di installazione di Perugia.
